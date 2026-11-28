@@ -576,13 +576,19 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.48;
+  opacity: 0.78;
+}
+
+@media (max-width: 767px) {
+  .hero-bg-img {
+    object-position: 35% center;
+  }
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(115deg, rgba(11, 42, 107, 0.86) 0%, rgba(10, 61, 158, 0.52) 100%);
+  background: linear-gradient(115deg, rgba(11, 42, 107, 0.78) 0%, rgba(10, 61, 158, 0.56) 100%);
 }
 
 .hero-stripes {
