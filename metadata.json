@@ -1,0 +1,6 @@
+{
+  "name": "CONSTRUZ — Engineering & Construction",
+  "description": "Precision engineering, commercial construction, and transparent turnkey execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
