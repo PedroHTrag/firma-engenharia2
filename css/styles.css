@@ -1276,6 +1276,23 @@ section[id] {
   margin-top: -24px;
 }
 
+.cta-final-bg-img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+}
+
+.cta-final-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(125deg, rgba(11, 42, 107, 0.84) 0%, rgba(10, 61, 158, 0.72) 100%);
+}
+
 @media (min-width: 1024px) {
   .cta-final {
     padding: 92px 0 76px;
